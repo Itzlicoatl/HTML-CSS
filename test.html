@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест на Сарумана</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+<h1>Тест: Когда Саруман Мудрый променял мудрость на безумие?</h1>
+<hr>
+<p class="start">
+    После прочтения текста на <a href="index.html">данной странице</a>, предлагаем вам пройти тест.
+    <br>
+    Варианты ответа могут быть от одного до нескольких. Кроме вопросов по тексту присутствуют некоторые общие вопросы. Не забудьте отправить ответы в конце.
+    <br>
+    Удачи!
+</p>
+<img id="gandalfGif" src="https://media1.tenor.com/m/Mu9N3hLiMC0AAAAC/gandalf-gif.gif" alt="Gandalf">
+<hr>
+
+<form action="/handler.php" method="post">
+
+    <fieldset>
+        <legend>Верны ли следующие утверждения?</legend>
+        У Сарумана было Кольцо Власти, называемое Нарья.
+        <label><input type="radio" value="1" name="answer1"> Да</label>
+        <label><input type="radio" value="2" name="answer1"> Нет</label>
+        <br>
+        Саруман является главой ордена Истари.
+        <label><input type="radio" value="1" name="answer2"> Да</label>
+        <label><input type="radio" value="2" name="answer2"> Нет</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>В каком году Саруман подчинил короля Рохана Теодена?</legend>
+        <label for="sarumanYear">Выберите ответ:</label>
+        <select id="sarumanYear" name="answer">
+            <option value="">-----</option>
+            <option value="1">2759</option>
+            <option value="2">3000</option>
+            <option value="3">3014</option>
+        </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>Какие имена и прозвища носил Саруман?</legend>
+        <label for="names">Выберите ответы (через ctrl):</label>
+        <select id="names" name="names" multiple size="6">
+            <option value="1">Саруман Белый</option>
+            <option value="2">Курумо</option>
+            <option value="3">Митрандир</option>
+            <option value="4">Шарку</option>
+            <option value="5">Радагаст</option>
+            <option value="6">Саруман Многоцветный</option>
+        </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>В каком году Саруман открыто показал свое предательство?</legend>
+        <label for="year">Введите ответ:</label>
+        <input type="text" id="year" name="yearOfFall" placeholder="Введите ответ...">
+    </fieldset>
+
+    <fieldset>
+        <legend>Как Вы познакомились со вселенной "Властелин Колец"?</legend>
+        <label><input type="checkbox" value="1" name="check"> Книги</label>
+        <label><input type="checkbox" value="2" name="check"> Фильмы</label>
+        <label><input type="checkbox" value="3" name="check"> Друзья-толкинисты</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Что Вы думаете о Сарумане как персонаже?</legend>
+        <label for="character">Введите ответ:</label>
+        <textarea id="character" name="thoughtsOnCharacter" placeholder="Введите ответ..."></textarea>
+    </fieldset>
+
+    <input type="checkbox" id="thanks" class="modalCheck">
+    <label for="thanks" class="submitButton">Отправить ответы</label>
+    <div class="modalOverlay">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="thanksTitle">
+            <p id="thanksTitle">Спасибо за ответы!</p>
+            <label for="thanks" class="modalClose">Закрыть</label>
+        </div>
+    </div>
+</form>
+</main>
+</body>
+</html>

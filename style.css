@@ -1,0 +1,200 @@
+.page {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.page a {
+    color: #8ab4f8;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.page a:visited {
+    color: #c58af9;
+}
+
+.page a:hover {
+    color: #ffffff;
+}
+
+.page a:active {
+    color: #ffd166;
+}
+
+.page a:focus-visible {
+    outline: 2px solid #8ab4f8;
+    outline-offset: 2px;
+}
+
+.page ol,
+.page ul {
+    color: #e8e8ea;
+    display: table;
+    margin: 16px auto;
+    padding-left: 1.5em;
+}
+
+.page .submitButton {
+    display: block;
+    margin: 24px auto 0;
+}
+
+.start {
+    color: azure;
+    text-align: center;
+}
+
+.end {
+    color: azure;
+    text-align: center;
+}
+
+p {
+    color: azure;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    text-align: justify;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 18px;
+}
+
+legend {color: azure;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    text-align: justify;
+    font-weight: bold;
+    margin: 12px;
+}
+
+fieldset {
+    margin: 24px;
+    color: azure;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #151517;
+}
+
+input, textarea, select {
+    background-color: #1b1b1c;
+    color: #ffffff;
+}
+
+table {
+    border: 2px solid aliceblue;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+    float: none;
+    width: auto;
+}
+
+th, td {
+    border: 1px solid aliceblue;
+    padding: 8px 12px;
+    color: azure;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    text-align: center;;
+}
+
+#rutubeVideo {
+    display: block;
+    margin: 24px auto;
+}
+
+#gandalfGif {
+    display: block;
+    margin: 0 auto;
+    width: 240px;
+    height: 100px;
+}
+
+#testText {
+    color: azure;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+#saruman {
+    display: block;
+    margin: 0 auto;
+    width: 600px;
+    height: 370px;
+}
+
+#sarumanNames {
+    color: azure;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.modalCheck {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.submitButton {
+    display: block;
+    width: fit-content;
+    padding: 8px 18px;
+    margin: 24px auto 0;
+    border-radius: 6px;
+    background: #8ab4f8;
+    color: #151517;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+}
+
+.modalOverlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.7);
+    align-items: center;
+    justify-content: center;
+}
+
+.modalCheck:checked ~ .modalOverlay {
+    display: flex;
+}
+
+.modal {
+    background: #1b1b1c;
+    color: #f0f0f0;
+    border-radius: 12px;
+    padding: 24px 32px;
+    text-align: center;
+}
+
+.modal p {
+    margin: 0 0 16px;
+    font-size: 20px;
+}
+
+.modalClose {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: #8ab4f8;
+    color: #151517;
+    cursor: pointer;
+    user-select: none;
+}
